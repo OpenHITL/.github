@@ -6,6 +6,8 @@ The short version: agent ecosystems already have protocols for client sessions, 
 
 That is what OpenHITL is for.
 
+![schematic-diagram](schematic-diagram.jpg)
+
 ## What this project is trying to fix
 
 Today, approvals are fragmented.
